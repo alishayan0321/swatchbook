@@ -1,13 +1,17 @@
 /* SWATCHBOOK build tool — generates index.html from the CSS named-colour list.
    This is tooling, not part of the site: the shipped page is plain HTML + CSS
-   with no script tags. Run: node tools/build.mjs */
+   with no script tags. Run: node tools/build.mjs
+
+   The colour list is vendored from bahamas10/css-color-names (MIT) under
+   sources/css-color-names/ — see SOURCE.md and LICENSE there. */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
-const colors = JSON.parse(fs.readFileSync(path.join(HERE, "colors.json"), "utf8"));
+const SOURCE = path.join(ROOT, "sources", "css-color-names", "css-color-names.json");
+const colors = JSON.parse(fs.readFileSync(SOURCE, "utf8"));
 
 const FAMILIES = [
   { id: "red", label: "Reds", note: "Reds, crimsons, and the browns that live near them." },
