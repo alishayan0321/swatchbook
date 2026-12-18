@@ -1,0 +1,2329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="description" content="SWATCHBOOK — every CSS named colour with its HEX, RGB and HSL codes, plus tints, shades and complements computed live in CSS. No JavaScript.">
+<title>SWATCHBOOK — every colour has a code</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230b0c0e'/%3E%3Ccircle cx='8' cy='8' r='3.2' fill='%23ff5c5c'/%3E%3Ccircle cx='16' cy='8' r='3.2' fill='%23ffd166'/%3E%3Ccircle cx='8' cy='16' r='3.2' fill='%235cff9e'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%235ca8ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">SWATCHBOOK</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#index">Index</a>
+    <a href="#how">How</a>
+  </nav>
+  <span class="count">148 colours</span>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">A COLOUR CODE REFERENCE &middot; NO JAVASCRIPT</p>
+    <h1>Every colour has a code.</h1>
+    <p class="lede">148 CSS named colours with HEX, RGB and HSL &mdash; plus tints, shades and complements computed live by CSS. Click any code to select it, then copy.</p>
+    <div class="spectrum" aria-hidden="true"><i style="--c:#800000"></i><i style="--c:#8B0000"></i><i style="--c:#A52A2A"></i><i style="--c:#B22222"></i><i style="--c:#FF0000"></i><i style="--c:#CD5C5C"></i><i style="--c:#BC8F8F"></i><i style="--c:#F08080"></i><i style="--c:#FA8072"></i><i style="--c:#FFE4E1"></i><i style="--c:#FF6347"></i><i style="--c:#DC143C"></i><i style="--c:#FFC0CB"></i><i style="--c:#FFB6C1"></i><i style="--c:#E9967A"></i><i style="--c:#FF4500"></i><i style="--c:#FF7F50"></i><i style="--c:#FFA07A"></i><i style="--c:#A0522D"></i><i style="--c:#8B4513"></i><i style="--c:#D2691E"></i><i style="--c:#FFF5EE"></i><i style="--c:#F4A460"></i><i style="--c:#FFDAB9"></i><i style="--c:#CD853F"></i><i style="--c:#FAF0E6"></i><i style="--c:#FF8C00"></i><i style="--c:#FFE4C4"></i><i style="--c:#D2B48C"></i><i style="--c:#DEB887"></i><i style="--c:#FAEBD7"></i><i style="--c:#FFDEAD"></i><i style="--c:#FFEBCD"></i><i style="--c:#FFEFD5"></i><i style="--c:#FFE4B5"></i><i style="--c:#FFA500"></i><i style="--c:#F5DEB3"></i><i style="--c:#FDF5E6"></i><i style="--c:#FFFAF0"></i><i style="--c:#B8860B"></i><i style="--c:#DAA520"></i><i style="--c:#FFF8DC"></i><i style="--c:#FFD700"></i><i style="--c:#F0E68C"></i><i style="--c:#FFFACD"></i><i style="--c:#EEE8AA"></i><i style="--c:#BDB76B"></i><i style="--c:#808000"></i><i style="--c:#FFFF00"></i><i style="--c:#FAFAD2"></i><i style="--c:#F5F5DC"></i><i style="--c:#FFFFE0"></i><i style="--c:#FFFFF0"></i><i style="--c:#6B8E23"></i><i style="--c:#9ACD32"></i><i style="--c:#556B2F"></i><i style="--c:#ADFF2F"></i><i style="--c:#7CFC00"></i><i style="--c:#7FFF00"></i><i style="--c:#006400"></i><i style="--c:#008000"></i><i style="--c:#228B22"></i><i style="--c:#00FF00"></i><i style="--c:#32CD32"></i><i style="--c:#8FBC8F"></i><i style="--c:#90EE90"></i><i style="--c:#98FB98"></i><i style="--c:#F0FFF0"></i><i style="--c:#2E8B57"></i><i style="--c:#3CB371"></i><i style="--c:#00FF7F"></i><i style="--c:#00FA9A"></i><i style="--c:#66CDAA"></i><i style="--c:#7FFFD4"></i><i style="--c:#40E0D0"></i><i style="--c:#20B2AA"></i><i style="--c:#48D1CC"></i><i style="--c:#2F4F4F"></i><i style="--c:#2F4F4F"></i><i style="--c:#008080"></i><i style="--c:#008B8B"></i><i style="--c:#00FFFF"></i><i style="--c:#00FFFF"></i><i style="--c:#AFEEEE"></i><i style="--c:#E0FFFF"></i><i style="--c:#F0FFFF"></i><i style="--c:#00CED1"></i><i style="--c:#5F9EA0"></i><i style="--c:#B0E0E6"></i><i style="--c:#00BFFF"></i><i style="--c:#ADD8E6"></i><i style="--c:#87CEEB"></i><i style="--c:#87CEFA"></i><i style="--c:#4682B4"></i><i style="--c:#F0F8FF"></i><i style="--c:#708090"></i><i style="--c:#708090"></i><i style="--c:#778899"></i><i style="--c:#778899"></i><i style="--c:#1E90FF"></i><i style="--c:#B0C4DE"></i><i style="--c:#6495ED"></i><i style="--c:#4169E1"></i><i style="--c:#000080"></i><i style="--c:#00008B"></i><i style="--c:#191970"></i><i style="--c:#0000CD"></i><i style="--c:#0000FF"></i><i style="--c:#E6E6FA"></i><i style="--c:#483D8B"></i><i style="--c:#6A5ACD"></i><i style="--c:#7B68EE"></i><i style="--c:#9370DB"></i><i style="--c:#663399"></i><i style="--c:#8A2BE2"></i><i style="--c:#4B0082"></i><i style="--c:#9932CC"></i><i style="--c:#9400D3"></i><i style="--c:#BA55D3"></i><i style="--c:#800080"></i><i style="--c:#8B008B"></i><i style="--c:#FF00FF"></i><i style="--c:#FF00FF"></i><i style="--c:#EE82EE"></i><i style="--c:#DDA0DD"></i><i style="--c:#D8BFD8"></i><i style="--c:#DA70D6"></i><i style="--c:#C71585"></i><i style="--c:#FF1493"></i><i style="--c:#FF69B4"></i><i style="--c:#DB7093"></i><i style="--c:#FFF0F5"></i><i style="--c:#000000"></i><i style="--c:#696969"></i><i style="--c:#696969"></i><i style="--c:#808080"></i><i style="--c:#808080"></i><i style="--c:#A9A9A9"></i><i style="--c:#A9A9A9"></i><i style="--c:#C0C0C0"></i><i style="--c:#D3D3D3"></i><i style="--c:#D3D3D3"></i><i style="--c:#DCDCDC"></i><i style="--c:#F5F5F5"></i><i style="--c:#F5FFFA"></i><i style="--c:#F8F8FF"></i><i style="--c:#FFFAFA"></i><i style="--c:#FFFFFF"></i></div>
+    <div class="hero-meta">
+      <span><b>148</b> colours</span>
+      <span><b>3</b> code formats</span>
+      <span><b>0</b> script tags</span>
+    </div>
+  </section>
+
+  <section id="index" class="index">
+    <input type="radio" name="family" id="f-all" class="fam" checked>
+    <input type="radio" name="family" id="f-red" class="fam">
+    <input type="radio" name="family" id="f-orange" class="fam">
+    <input type="radio" name="family" id="f-yellow" class="fam">
+    <input type="radio" name="family" id="f-green" class="fam">
+    <input type="radio" name="family" id="f-cyan" class="fam">
+    <input type="radio" name="family" id="f-blue" class="fam">
+    <input type="radio" name="family" id="f-purple" class="fam">
+    <input type="radio" name="family" id="f-pink" class="fam">
+    <input type="radio" name="family" id="f-neutral" class="fam">
+    <div class="tabs" role="tablist" aria-label="Colour families">
+      <label for="f-all">All<span>148</span></label>
+      <label for="f-red">Reds<span>14</span></label>
+      <label for="f-orange">Oranges<span>27</span></label>
+      <label for="f-yellow">Yellows<span>12</span></label>
+      <label for="f-green">Greens<span>21</span></label>
+      <label for="f-cyan">Cyans<span>15</span></label>
+      <label for="f-blue">Blues<span>23</span></label>
+      <label for="f-purple">Purples<span>15</span></label>
+      <label for="f-pink">Pinks<span>5</span></label>
+      <label for="f-neutral">Neutrals<span>16</span></label>
+    </div>
+    <div class="family-note">
+      <p class="note note-all">All 148 CSS named colours, sorted by hue.</p>
+      <p class="note note-red">Reds, crimsons, and the browns that live near them.</p>
+      <p class="note note-orange">Oranges, corals and warm earth tones.</p>
+      <p class="note note-yellow">Yellows, golds and pale creams.</p>
+      <p class="note note-green">Greens, from lime to forest.</p>
+      <p class="note note-cyan">Cyans, teals and aquas.</p>
+      <p class="note note-blue">Blues, from sky to navy.</p>
+      <p class="note note-purple">Purples, violets and indigos.</p>
+      <p class="note note-pink">Pinks, magentas and hot roses.</p>
+      <p class="note note-neutral">Whites, blacks and greys.</p>
+    </div>
+    <div class="grid">
+      <article class="swatch" data-f="red" style="--c:#800000;--comp:hsl(180, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Maroon</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#800000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(128, 0, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#8B0000;--comp:hsl(180, 100%, 27%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#8B0000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(139, 0, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 100%, 27%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#A52A2A;--comp:hsl(180, 59%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Brown</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#A52A2A</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(165, 42, 42)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 59%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#B22222;--comp:hsl(180, 68%, 42%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Fire Brick</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#B22222</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(178, 34, 34)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 68%, 42%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FF0000;--comp:hsl(180, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF0000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 0, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#CD5C5C;--comp:hsl(180, 53%, 58%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Indian Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#CD5C5C</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(205, 92, 92)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 53%, 58%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#BC8F8F;--comp:hsl(180, 25%, 65%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Rosy Brown</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#BC8F8F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(188, 143, 143)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 25%, 65%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#F08080;--comp:hsl(180, 79%, 72%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Coral</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F08080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(240, 128, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 79%, 72%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FA8072;--comp:hsl(186, 93%, 71%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Salmon</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FA8072</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(250, 128, 114)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(6, 93%, 71%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FFE4E1;--comp:hsl(186, 100%, 94%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Misty Rose</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFE4E1</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 228, 225)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(6, 100%, 94%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FF6347;--comp:hsl(189, 100%, 64%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Tomato</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF6347</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 99, 71)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(9, 100%, 64%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#DC143C;--comp:hsl(168, 83%, 47%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Crimson</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DC143C</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(220, 20, 60)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(348, 83%, 47%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FFC0CB;--comp:hsl(170, 100%, 88%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Pink</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFC0CB</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 192, 203)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(350, 100%, 88%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="red" style="--c:#FFB6C1;--comp:hsl(171, 100%, 86%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Pink</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFB6C1</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 182, 193)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(351, 100%, 86%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#E9967A;--comp:hsl(195, 72%, 70%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Salmon</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#E9967A</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(233, 150, 122)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(15, 72%, 70%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FF4500;--comp:hsl(196, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Orange Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF4500</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 69, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(16, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FF7F50;--comp:hsl(196, 100%, 66%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Coral</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF7F50</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 127, 80)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(16, 100%, 66%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFA07A;--comp:hsl(197, 100%, 74%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Salmon</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFA07A</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 160, 122)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(17, 100%, 74%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#A0522D;--comp:hsl(199, 56%, 40%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Sienna</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#A0522D</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(160, 82, 45)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(19, 56%, 40%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#8B4513;--comp:hsl(205, 76%, 31%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Saddle Brown</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#8B4513</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(139, 69, 19)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(25, 76%, 31%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#D2691E;--comp:hsl(205, 75%, 47%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Chocolate</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#D2691E</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(210, 105, 30)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(25, 75%, 47%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFF5EE;--comp:hsl(205, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Sea Shell</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFF5EE</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 245, 238)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(25, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#F4A460;--comp:hsl(208, 87%, 67%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Sandy Brown</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F4A460</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(244, 164, 96)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(28, 87%, 67%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFDAB9;--comp:hsl(208, 100%, 86%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Peach Puff</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFDAB9</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 218, 185)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(28, 100%, 86%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#CD853F;--comp:hsl(210, 59%, 53%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Peru</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#CD853F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(205, 133, 63)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(30, 59%, 53%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FAF0E6;--comp:hsl(210, 67%, 94%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Linen</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FAF0E6</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(250, 240, 230)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(30, 67%, 94%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FF8C00;--comp:hsl(213, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Orange</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF8C00</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 140, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(33, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFE4C4;--comp:hsl(213, 100%, 88%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Bisque</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFE4C4</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 228, 196)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(33, 100%, 88%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#D2B48C;--comp:hsl(214, 44%, 69%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Tan</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#D2B48C</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(210, 180, 140)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(34, 44%, 69%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#DEB887;--comp:hsl(214, 57%, 70%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Burly Wood</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DEB887</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(222, 184, 135)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(34, 57%, 70%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FAEBD7;--comp:hsl(214, 78%, 91%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Antique White</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FAEBD7</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(250, 235, 215)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(34, 78%, 91%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFDEAD;--comp:hsl(216, 100%, 84%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Navajo White</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFDEAD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 222, 173)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(36, 100%, 84%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFEBCD;--comp:hsl(216, 100%, 90%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Blanched Almond</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFEBCD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 235, 205)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(36, 100%, 90%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFEFD5;--comp:hsl(217, 100%, 92%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Papaya Whip</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFEFD5</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 239, 213)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(37, 100%, 92%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFE4B5;--comp:hsl(218, 100%, 85%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Moccasin</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFE4B5</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 228, 181)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(38, 100%, 85%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFA500;--comp:hsl(219, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Orange</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFA500</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 165, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(39, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#F5DEB3;--comp:hsl(219, 77%, 83%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Wheat</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F5DEB3</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(245, 222, 179)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(39, 77%, 83%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FDF5E6;--comp:hsl(219, 85%, 95%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Old Lace</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FDF5E6</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(253, 245, 230)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(39, 85%, 95%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#FFFAF0;--comp:hsl(220, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Floral White</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFAF0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 250, 240)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(40, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#B8860B;--comp:hsl(223, 89%, 38%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Goldenrod</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#B8860B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(184, 134, 11)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(43, 89%, 38%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="orange" style="--c:#DAA520;--comp:hsl(223, 74%, 49%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Goldenrod</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DAA520</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(218, 165, 32)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(43, 74%, 49%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFF8DC;--comp:hsl(228, 100%, 93%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Corn Silk</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFF8DC</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 248, 220)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(48, 100%, 93%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFD700;--comp:hsl(231, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Gold</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFD700</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 215, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(51, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#F0E68C;--comp:hsl(234, 77%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Khaki</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F0E68C</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(240, 230, 140)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(54, 77%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFFACD;--comp:hsl(234, 100%, 90%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lemon Chiffon</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFACD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 250, 205)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(54, 100%, 90%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#EEE8AA;--comp:hsl(235, 67%, 80%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Pale Goldenrod</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#EEE8AA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(238, 232, 170)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(55, 67%, 80%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#BDB76B;--comp:hsl(236, 38%, 58%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Khaki</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#BDB76B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(189, 183, 107)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(56, 38%, 58%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#808000;--comp:hsl(240, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Olive</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#808000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(128, 128, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFFF00;--comp:hsl(240, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Yellow</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFF00</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 255, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FAFAD2;--comp:hsl(240, 80%, 90%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Goldenrod Yellow</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FAFAD2</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(250, 250, 210)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 80%, 90%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#F5F5DC;--comp:hsl(240, 56%, 91%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Beige</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F5F5DC</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(245, 245, 220)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 56%, 91%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFFFE0;--comp:hsl(240, 100%, 94%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Yellow</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFFE0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 255, 224)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 100%, 94%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="yellow" style="--c:#FFFFF0;--comp:hsl(240, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Ivory</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFFF0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 255, 240)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(60, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#6B8E23;--comp:hsl(260, 60%, 35%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Olive Drab</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#6B8E23</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(107, 142, 35)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(80, 60%, 35%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#9ACD32;--comp:hsl(260, 61%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Yellow Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#9ACD32</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(154, 205, 50)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(80, 61%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#556B2F;--comp:hsl(262, 39%, 30%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Olive Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#556B2F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(85, 107, 47)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(82, 39%, 30%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#ADFF2F;--comp:hsl(264, 100%, 59%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Green Yellow</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#ADFF2F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(173, 255, 47)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(84, 100%, 59%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#7CFC00;--comp:hsl(270, 100%, 49%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lawn Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#7CFC00</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(124, 252, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(90, 100%, 49%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#7FFF00;--comp:hsl(270, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Chartreuse</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#7FFF00</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(127, 255, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(90, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#006400;--comp:hsl(300, 100%, 20%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#006400</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 100, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 100%, 20%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#008000;--comp:hsl(300, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#008000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 128, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#228B22;--comp:hsl(300, 61%, 34%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Forest Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#228B22</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(34, 139, 34)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 61%, 34%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#00FF00;--comp:hsl(300, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lime</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00FF00</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 255, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#32CD32;--comp:hsl(300, 61%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lime Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#32CD32</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(50, 205, 50)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 61%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#8FBC8F;--comp:hsl(300, 25%, 65%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Sea Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#8FBC8F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(143, 188, 143)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 25%, 65%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#90EE90;--comp:hsl(300, 73%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#90EE90</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(144, 238, 144)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 73%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#98FB98;--comp:hsl(300, 93%, 79%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Pale Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#98FB98</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(152, 251, 152)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 93%, 79%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#F0FFF0;--comp:hsl(300, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Honey Dew</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F0FFF0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(240, 255, 240)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(120, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#2E8B57;--comp:hsl(326, 50%, 36%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Sea Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#2E8B57</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(46, 139, 87)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(146, 50%, 36%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#3CB371;--comp:hsl(327, 50%, 47%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Sea Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#3CB371</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(60, 179, 113)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(147, 50%, 47%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#00FF7F;--comp:hsl(330, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Spring Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00FF7F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 255, 127)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(150, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#00FA9A;--comp:hsl(337, 100%, 49%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Spring Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00FA9A</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 250, 154)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(157, 100%, 49%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#66CDAA;--comp:hsl(340, 51%, 60%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Aquamarine</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#66CDAA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(102, 205, 170)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(160, 51%, 60%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="green" style="--c:#7FFFD4;--comp:hsl(340, 100%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Aquamarine</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#7FFFD4</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(127, 255, 212)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(160, 100%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#40E0D0;--comp:hsl(354, 72%, 56%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Turquoise</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#40E0D0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(64, 224, 208)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(174, 72%, 56%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#20B2AA;--comp:hsl(357, 70%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Sea Green</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#20B2AA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(32, 178, 170)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(177, 70%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#48D1CC;--comp:hsl(358, 60%, 55%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Turquoise</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#48D1CC</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(72, 209, 204)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(178, 60%, 55%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#2F4F4F;--comp:hsl(0, 25%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Slate Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#2F4F4F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(47, 79, 79)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 25%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#2F4F4F;--comp:hsl(0, 25%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Slate Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#2F4F4F</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(47, 79, 79)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 25%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#008080;--comp:hsl(0, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Teal</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#008080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 128, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#008B8B;--comp:hsl(0, 100%, 27%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Cyan</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#008B8B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 139, 139)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 27%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#00FFFF;--comp:hsl(0, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Aqua</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00FFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 255, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#00FFFF;--comp:hsl(0, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Cyan</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00FFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 255, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#AFEEEE;--comp:hsl(0, 65%, 81%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Pale Turquoise</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#AFEEEE</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(175, 238, 238)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 65%, 81%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#E0FFFF;--comp:hsl(0, 100%, 94%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Cyan</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#E0FFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(224, 255, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 94%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#F0FFFF;--comp:hsl(0, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Azure</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F0FFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(240, 255, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(180, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#00CED1;--comp:hsl(1, 100%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Turquoise</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00CED1</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 206, 209)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(181, 100%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#5F9EA0;--comp:hsl(2, 25%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Cadet Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#5F9EA0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(95, 158, 160)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(182, 25%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="cyan" style="--c:#B0E0E6;--comp:hsl(7, 52%, 80%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Powder Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#B0E0E6</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(176, 224, 230)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(187, 52%, 80%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#00BFFF;--comp:hsl(15, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Deep Sky Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00BFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 191, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(195, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#ADD8E6;--comp:hsl(15, 53%, 79%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#ADD8E6</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(173, 216, 230)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(195, 53%, 79%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#87CEEB;--comp:hsl(17, 71%, 73%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Sky Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#87CEEB</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(135, 206, 235)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(197, 71%, 73%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#87CEFA;--comp:hsl(23, 92%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Sky Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#87CEFA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(135, 206, 250)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(203, 92%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#4682B4;--comp:hsl(27, 44%, 49%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Steel Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#4682B4</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(70, 130, 180)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(207, 44%, 49%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#F0F8FF;--comp:hsl(28, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Alice Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F0F8FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(240, 248, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(208, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#708090;--comp:hsl(30, 13%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Slate Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#708090</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(112, 128, 144)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(210, 13%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#708090;--comp:hsl(30, 13%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Slate Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#708090</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(112, 128, 144)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(210, 13%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#778899;--comp:hsl(30, 14%, 53%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Slate Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#778899</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(119, 136, 153)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(210, 14%, 53%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#778899;--comp:hsl(30, 14%, 53%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Slate Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#778899</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(119, 136, 153)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(210, 14%, 53%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#1E90FF;--comp:hsl(30, 100%, 56%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dodger Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#1E90FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(30, 144, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(210, 100%, 56%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#B0C4DE;--comp:hsl(34, 41%, 78%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Steel Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#B0C4DE</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(176, 196, 222)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(214, 41%, 78%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#6495ED;--comp:hsl(39, 79%, 66%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Cornflower Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#6495ED</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(100, 149, 237)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(219, 79%, 66%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#4169E1;--comp:hsl(45, 73%, 57%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Royal Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#4169E1</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(65, 105, 225)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(225, 73%, 57%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#000080;--comp:hsl(60, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Navy</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#000080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 0, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#00008B;--comp:hsl(60, 100%, 27%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#00008B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 0, 139)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 100%, 27%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#191970;--comp:hsl(60, 64%, 27%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Midnight Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#191970</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(25, 25, 112)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 64%, 27%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#0000CD;--comp:hsl(60, 100%, 40%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#0000CD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 0, 205)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 100%, 40%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#0000FF;--comp:hsl(60, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#0000FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 0, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#E6E6FA;--comp:hsl(60, 67%, 94%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lavender</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#E6E6FA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(230, 230, 250)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 67%, 94%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#483D8B;--comp:hsl(68, 39%, 39%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Slate Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#483D8B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(72, 61, 139)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(248, 39%, 39%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#6A5ACD;--comp:hsl(68, 53%, 58%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Slate Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#6A5ACD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(106, 90, 205)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(248, 53%, 58%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="blue" style="--c:#7B68EE;--comp:hsl(69, 80%, 67%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Slate Blue</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#7B68EE</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(123, 104, 238)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(249, 80%, 67%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#9370DB;--comp:hsl(80, 60%, 65%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Purple</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#9370DB</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(147, 112, 219)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(260, 60%, 65%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#663399;--comp:hsl(90, 50%, 40%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Rebecca Purple</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#663399</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(102, 51, 153)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(270, 50%, 40%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#8A2BE2;--comp:hsl(91, 76%, 53%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Blue Violet</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#8A2BE2</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(138, 43, 226)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(271, 76%, 53%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#4B0082;--comp:hsl(95, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Indigo</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#4B0082</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(75, 0, 130)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(275, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#9932CC;--comp:hsl(100, 61%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Orchid</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#9932CC</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(153, 50, 204)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(280, 61%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#9400D3;--comp:hsl(102, 100%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Violet</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#9400D3</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(148, 0, 211)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(282, 100%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#BA55D3;--comp:hsl(108, 59%, 58%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Orchid</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#BA55D3</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(186, 85, 211)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(288, 59%, 58%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#800080;--comp:hsl(120, 100%, 25%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Purple</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#800080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(128, 0, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 100%, 25%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#8B008B;--comp:hsl(120, 100%, 27%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Magenta</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#8B008B</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(139, 0, 139)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 100%, 27%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#FF00FF;--comp:hsl(120, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Fuchsia</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF00FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 0, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#FF00FF;--comp:hsl(120, 100%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Magenta</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF00FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 0, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 100%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#EE82EE;--comp:hsl(120, 76%, 72%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Violet</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#EE82EE</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(238, 130, 238)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 76%, 72%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#DDA0DD;--comp:hsl(120, 47%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Plum</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DDA0DD</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(221, 160, 221)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 47%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#D8BFD8;--comp:hsl(120, 24%, 80%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Thistle</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#D8BFD8</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(216, 191, 216)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(300, 24%, 80%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="purple" style="--c:#DA70D6;--comp:hsl(122, 59%, 65%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Orchid</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DA70D6</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(218, 112, 214)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(302, 59%, 65%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="pink" style="--c:#C71585;--comp:hsl(142, 81%, 43%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Medium Violet Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#C71585</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(199, 21, 133)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(322, 81%, 43%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="pink" style="--c:#FF1493;--comp:hsl(148, 100%, 54%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Deep Pink</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF1493</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 20, 147)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(328, 100%, 54%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="pink" style="--c:#FF69B4;--comp:hsl(150, 100%, 71%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Hot Pink</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FF69B4</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 105, 180)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(330, 100%, 71%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="pink" style="--c:#DB7093;--comp:hsl(160, 60%, 65%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Pale Violet Red</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DB7093</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(219, 112, 147)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(340, 60%, 65%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="pink" style="--c:#FFF0F5;--comp:hsl(160, 100%, 97%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Lavender Blush</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFF0F5</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 240, 245)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(340, 100%, 97%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#000000;--comp:hsl(180, 0%, 0%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Black</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#000000</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(0, 0, 0)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 0%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#696969;--comp:hsl(180, 0%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dim Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#696969</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(105, 105, 105)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#696969;--comp:hsl(180, 0%, 41%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dim Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#696969</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(105, 105, 105)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 41%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#808080;--comp:hsl(180, 0%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#808080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(128, 128, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#808080;--comp:hsl(180, 0%, 50%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#808080</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(128, 128, 128)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 50%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#A9A9A9;--comp:hsl(180, 0%, 66%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#A9A9A9</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(169, 169, 169)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 66%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#A9A9A9;--comp:hsl(180, 0%, 66%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Dark Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#A9A9A9</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(169, 169, 169)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 66%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#C0C0C0;--comp:hsl(180, 0%, 75%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Silver</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#C0C0C0</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(192, 192, 192)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 75%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#D3D3D3;--comp:hsl(180, 0%, 83%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Gray</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#D3D3D3</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(211, 211, 211)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 83%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#D3D3D3;--comp:hsl(180, 0%, 83%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Light Grey</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#D3D3D3</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(211, 211, 211)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 83%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#DCDCDC;--comp:hsl(180, 0%, 86%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Gainsboro</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#DCDCDC</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(220, 220, 220)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 86%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#F5F5F5;--comp:hsl(180, 0%, 96%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>White Smoke</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F5F5F5</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(245, 245, 245)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 96%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#F5FFFA;--comp:hsl(330, 100%, 98%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Mint Cream</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F5FFFA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(245, 255, 250)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(150, 100%, 98%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#F8F8FF;--comp:hsl(60, 100%, 99%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Ghost White</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#F8F8FF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(248, 248, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(240, 100%, 99%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#FFFAFA;--comp:hsl(180, 100%, 99%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>Snow</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFAFA</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 250, 250)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 100%, 99%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="swatch" data-f="neutral" style="--c:#FFFFFF;--comp:hsl(180, 0%, 100%)">
+        <div class="chip" aria-hidden="true"></div>
+        <div class="body">
+          <h3>White</h3>
+          <div class="codes">
+            <div class="code-row"><span>HEX</span><code class="code" title="Click to select">#FFFFFF</code></div>
+            <div class="code-row"><span>RGB</span><code class="code" title="Click to select">rgb(255, 255, 255)</code></div>
+            <div class="code-row"><span>HSL</span><code class="code" title="Click to select">hsl(0, 0%, 100%)</code></div>
+          </div>
+          <div class="ramp-row">
+            <div class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="comp" title="Complementary colour" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="section-head">
+      <h2>How it works</h2>
+      <p>Three small ideas, no script.</p>
+    </div>
+    <div class="how-grid">
+      <article class="how-card">
+        <span class="how-num">01</span>
+        <h3>Pick a family</h3>
+        <p>The tabs are hidden radio buttons. <code>:checked</code> plus a sibling combinator shows the matching swatches &mdash; the filter is the browser's own form state.</p>
+      </article>
+      <article class="how-card">
+        <span class="how-num">02</span>
+        <h3>Click a code</h3>
+        <p>Every code carries <code>user-select: all</code> and <code>cursor: copy</code>. One click selects the whole value, so Ctrl+C is all that is left.</p>
+      </article>
+      <article class="how-card">
+        <span class="how-num">03</span>
+        <h3>Tints, shades, complement</h3>
+        <p>The ramp is <code>color-mix(in oklab, &hellip;)</code> against white and black. The complement is relative colour syntax: <code>hsl(from var(--c) calc(h + 180) s l)</code>. Nothing is pre-baked.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>SWATCHBOOK &mdash; 148 CSS named colours</span>
+  <span>1 HTML file &middot; 1 CSS file &middot; 0 script tags</span>
+</footer>
+
+</body>
+</html>
